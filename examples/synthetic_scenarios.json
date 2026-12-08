@@ -1,0 +1,25 @@
+{
+  "e7765aac3b55": {
+    "dataset": "synthetic",
+    "clients": 2,
+    "rounds": 2,
+    "local_epochs": 1,
+    "batch_size": 32,
+    "lr": 0.05,
+    "partition": "iid",
+    "alpha": 0.5,
+    "min_client_samples": 16,
+    "validation_fraction": 0.1,
+    "train_limit": 160,
+    "test_limit": 80,
+    "network": "heterogeneous",
+    "upload_mbps": 5.0,
+    "download_mbps": 20.0,
+    "rtt_ms": 30.0,
+    "upload_budget_s": 0.05,
+    "target_accuracy": 0.8,
+    "threads": 1,
+    "device": "cpu",
+    "execution": "local"
+  }
+}

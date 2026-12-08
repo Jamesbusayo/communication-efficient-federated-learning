@@ -1,0 +1,1 @@
+{"dataset":"synthetic","clients":2,"rounds":2,"train_limit":160,"test_limit":80,"batch_size":32,"seed":42,"target_accuracy":0.8,"method":"none"}

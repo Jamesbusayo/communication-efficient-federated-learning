@@ -1,0 +1,1 @@
+{"dataset":"mnist","clients":10,"rounds":30,"seed":42,"partition":"iid","method":"none","target_accuracy":0.9}

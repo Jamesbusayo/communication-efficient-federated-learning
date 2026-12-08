@@ -1,0 +1,6 @@
+{
+  "base":{"dataset":"mnist","clients":10,"rounds":10,"train_limit":5000,"test_limit":1000,"target_accuracy":0.9},
+  "grid":{"seed":[42],"network":["heterogeneous"]},
+  "partitions":[{"partition":"iid"},{"partition":"dirichlet","alpha":0.5}],
+  "variants":[{"method":"none"},{"method":"fp16"},{"method":"int8"},{"method":"topk","keep_fraction":0.25},{"method":"topk","keep_fraction":0.1},{"method":"topk","keep_fraction":0.1,"error_feedback":true},{"method":"adaptive","error_feedback":true}]
+}
