@@ -11,3 +11,5 @@ analysis/
 .DS_Store
 .idea/
 *.iml
+docker-results/
+compose-results/
